@@ -1,0 +1,18 @@
+{
+  "name": "Typst Devcontainer",
+  "context": "..",
+  "dockerFile": "Dockerfile",
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "myriad-dreamin.tinymist",
+        "elijah-potter.harper"
+      ]
+    }
+  },
+  "postStartCommand": "ls modern-cv || typst init @preview/modern-cv:0.9.0"
+}
