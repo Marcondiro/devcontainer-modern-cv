@@ -9,7 +9,7 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        "myriad-dreamin.tinymist",
+        "myriad-dreamin.tinymist@0.14.10",
         "elijah-potter.harper"
       ]
     }
